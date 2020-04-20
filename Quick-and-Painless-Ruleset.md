@@ -76,4 +76,4 @@ We ignore this rule so that every gunfight doesn't become a race to get out of c
 Spells count as edges for the purposes of the "use of edges against other kin" escape roll modifier.  Spells explicitly intended to be used on a type of kin or kin-enemy such as Dispossession or Exorcism are not subject to this rule.
 
 ### Event Manipulation
-`I'll... I'll get to this, one day.`
+> I'll... I'll get to this, one day.
