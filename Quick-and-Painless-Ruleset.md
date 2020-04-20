@@ -74,7 +74,7 @@ Treat all attacks as automatic weapon fire solely for the purpose of cover rules
 
 ### Point Blank Shots (Street Velocity) Ignored
 We ignore this rule so that every gunfight doesn't become a race to get out of cover and shove your gun into the enemies face. 
-> Perhaps with some strategic turn holding or refusing to let characters run and gun this could avoided, but rather then overthinking it this seems like the quickest way to avoid things getting too "Gun fu"
+> Perhaps with some strategic turn holding or refusing to let characters run and gun this could avoided, but rather then overthinking it this seems like the quickest way to avoid things getting too "Gun fu".
 
 ### "Use of Edges against other kin" rules apply to spells
 Spells count as edges for the purposes of the "use of edges against other kin" escape roll modifier.  Spells explicitly intended to be used on a type of kin or kin-enemy such as Dispossession or Exorcism are not subject to this rule.
