@@ -1,1 +1,1 @@
-Rules are organised by system via the sidebar to your right.
+Rules are organised under their system in the sidebar to your right.
