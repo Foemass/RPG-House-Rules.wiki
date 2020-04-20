@@ -41,16 +41,16 @@ In cases where an Edge's score is not factored into damage, range, movement spee
 ### Drain Edge Tweaked for Combat
 To drain an unwilling victim a kin must use the Soft Martial Arts special maneuver Hold, (see Nightlife core rules.)  This is mechanically identical to a standard soft martial arts hold (including the skill requirement) EXCEPT whenever the character would inflict their damage potential they instead drain SP as per their rate of draining.  
 
-When using these rules I recommend giving the Soft Martial Arts skill any creature that attacks primarily via drain, (such as Virus Members.)
+When using these rules I recommend giving the Soft Martial Arts skill to any creature that attacks primarily via drain, (such as Virus Members.)
 
-The above rules do not apply to Kin/Kin-Enemies which don't need to hold their victims in order to drain.   
+The above rules do not apply to Kin/Kin-Enemies who don't need to hold their victims in order to drain.   
 
 You only pay the humanity cost of using the Drain Edge once at the end of a combat.  Subsequently you can use the drain edge any number of times against any number of targets during a combat and only pay the cost once at its conclusion.  To determine which humanity cost to pay choose the highest cost applicable to any of the drain uses that combat.
 
-All of these rules are only intended to be used in conjunction with the -significant- reduction in drain damage from street velocity. 
+All of these rules are intended to be used in conjunction with the -significant- reduction in drain damage from street velocity. 
 
 ### Skinthieves' Skinstealing Nerfed
-Skinstealing behaves as the drain rules above, but deals 2d10 ATT loss in place of drain and has no humanity cost.  A character reduced to 0 or lower ATT has their skin completely removed and dies.  There is no permanent ATT loss however, the ATT loss will not disappear with resurrection.  
+Skinstealing behaves as the drain rules above, but deals 2d10 ATT loss in place of drain and has no humanity cost.  A character reduced to 0 or lower ATT has their skin completely removed and dies.  There is no permanent ATT loss but it must be healed normally, resurrection does not reverse it.  
 
 ### Combat Movement Codified
 |  | Close Combat Skill/Edge | Ranged Combat Skill/Edge | Any other Action
@@ -62,13 +62,13 @@ Skinstealing behaves as the drain rules above, but deals 2d10 ATT loss in place 
 | Any other form of movement | Can't be performed | Can't be performed | Can't be performed
 
 ### Cover Nerfed
-Treat all attacks as automatic weapon fire solely for the purpose of cover rules.  Never apply modifiers to attack roles for cover.
+Treat all attacks as automatic weapon fire solely for the purpose of cover rules.  Never apply modifiers to attack roles due to cover.
 
 > Unless i'm misinterpreting the 3rd ed rules, they make anyone consciously exposing the minimum required amount to shoot not hit-able by an NPC with a default ranged weapon score, unless they roll a 1.  Using the automatic weapon cover rules gives mooks a better, (albeit still slim,) chance in a strategic shootout.  
 
 ### Point Blank Shots (Street Velocity) Ignored
 We ignore this rule so that every gunfight doesn't become a race to get out of cover and shove your gun into the enemies face. 
-> Perhaps with some strategic turn holding or refusing to let characters run and gun this could avoided, but rather then overthinking it this seems like the quickest way to avoid things getting too "Gun fu".
+> Perhaps with some strategic turn holding or refusing to let characters run and gun this could be avoided, but rather then overthinking it this seems like the quickest way to avoid things getting too "Gun fu".
 
 ### "Use of Edges against other kin" rules apply to spells
 Spells count as edges for the purposes of the "use of edges against other kin" escape roll modifier.  Spells explicitly intended to be used on a type of kin or kin-enemy such as Dispossession or Exorcism are not subject to this rule.
