@@ -1,3 +1,3 @@
 **NightLife: The Role-Playing Game of Urban Horror**
 
-"Quick and Painless" rule set
+[Quick and Painless Ruleset](https://github.com/Foemass/RPG-House-Rules/wiki/Quick-and-Painless-Ruleset)
