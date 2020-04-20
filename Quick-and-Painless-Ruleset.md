@@ -2,7 +2,7 @@ _These house rules are intended for use alongside the Nightlife 3rd edition and 
 
 _They were primarily designed for optional use alongside my Roll20 Custom Character Sheet. However, many of them either weren't appropriate for inclusion in the sheet or have yet to be implemented there._
 
-_There is nothing wrong with the original NightLife rules, so these houserules should not be viewed as an attack on them.  Simply put, myself and my gaming group preferences are not very Old School, so I've endeavored to revisit some the rules with an ideology inspired by recently published RPGs._
+_There is nothing wrong with the original NightLife rules, so these houserules should not be viewed as an attack on them.  Simply put, myself and my gaming group preferences are not very Old School, so I've endeavored to revisit some the rules with an design ideology inspired by recently published RPGs._
 
 ### Less One Roll Defeats
 Players and boss-npcs may re-roll their escape roll (or other preventative roll) for any active "Save Or Suck" effect at the end of their battle turn. 
