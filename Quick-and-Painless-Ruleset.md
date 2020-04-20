@@ -1,5 +1,9 @@
 _These house rules are intended for use alongside the Nightlife 3rd edition and Nightlife Street Velocity rules._
 
+_They were primarily designed for optional use alongside my Roll20 Custom Character Sheet. However, many of them either weren't appropriate for inclusion in the sheet or have yet to be implemented there._
+
+_There is nothing wrong with the original NightLife rules, so these houserules should not be viewed as an attack on them.  However, myself and my gaming group preferences are not very Old School, so I've endeavored to revisit some the rules with an ideology inspired by recently published RPGs._
+
 ### Less One Roll Defeats
 Players and boss-npcs may re-roll their escape roll (or other preventative roll) for any active "Save Or Suck" effect at the end of their battle turn. 
 
@@ -16,7 +20,7 @@ During "downtime days" each player character gains the same amount of Humanity. 
 
 > My motivations for this are threefold:
 > * This stops large chunks of downtime being more rewarding (and thus appealing) then participating in the narrative.
-> * This generally keeps things fairer.
+> * This generally keeps things fairer between players.
 > * This stops players being motivated to "social powergame" their character's daily routine into involving as much human interaction as possible. 
 
 Furthermore there is no humanity cost for edges used during downtime, IE done as "fluff" or routine rather then in pursuit of any particular goal.   
@@ -76,4 +80,4 @@ We ignore this rule so that every gunfight doesn't become a race to get out of c
 Spells count as edges for the purposes of the "use of edges against other kin" escape roll modifier.  Spells explicitly intended to be used on a type of kin or kin-enemy such as Dispossession or Exorcism are not subject to this rule.
 
 ### Event Manipulation
-> I'll... I'll get to this, one day.
+> This is a placeholder.  This one needs extra consideration, i'll return to it in time.  
