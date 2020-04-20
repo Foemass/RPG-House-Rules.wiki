@@ -55,11 +55,11 @@ Skinstealing behaves as the drain rules above, but deals 2d10 ATT loss in place 
 ### Combat Movement Codified
 |  | Close Combat Skill/Edge | Ranged Combat Skill/Edge | Any other Action
 | --- | --- | --- | --- |
-| Walking | No modifier | +10 modifier | No modifier
-| Jogging | No modifier | +20 modifier | Draw & Evasion action only
-| Running | Can't be performed | Can't be performed | Evasion action only
-| Speed Edge or Shapechanged Movement | No modifier | No modifier | No modifier
-| Any other form of movement | Can't be performed | Can't be performed | Can't be performed
+| **Walking** | No modifier | +10 modifier | No modifier
+| **Jogging** | No modifier | +20 modifier | Draw & Evasion action only
+| **Running** | Can't be performed | Can't be performed | Evasion action only
+| **Speed Edge or Shapechanged Movement** | No modifier | No modifier | No modifier
+| **Any other form of movement** | Can't be performed | Can't be performed | Can't be performed
 
 ### Cover Nerfed
 Treat all attacks as automatic weapon fire solely for the purpose of cover rules.  Never apply modifiers to attack roles due to cover.
