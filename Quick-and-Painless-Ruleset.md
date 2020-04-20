@@ -26,7 +26,7 @@ During "downtime days" each player character gains the same amount of Humanity. 
 Furthermore there is no humanity cost for edges used during downtime, IE done as "fluff" or routine rather then in pursuit of any particular goal.   
 
 ### Minimum Damage
-Regardless of Armor or Weapons Immunity edges, successful attacks, (IE attacks where the combat skill roll was successful,) usually do a minimum amount of damage.  Minimum damage is equal to (Damage Potential + HTH Damage)÷5 for hand-to-hand attacks and (Damage Potential)÷5 otherwise.  Damage Modifier is never added to Minimum Damage.  Round Minimum Damage to the closest whole number, Minimum Damage can be rounded to zero.  
+Regardless of Armor or Weapons Immunity edges, successful attacks, (IE attacks where the combat skill roll was successful,) do a minimum amount of damage.  Minimum damage is equal to (Damage Potential + HTH Damage)÷5 for hand-to-hand attacks and (Damage Potential)÷5 otherwise.  Damage Modifier is never added to Minimum Damage.  Round Minimum Damage to the closest whole number, Minimum Damage can be rounded to zero.  
 
 ### Simplified Initiative
 At the start each combat each character determines their initiative and keeps the result for the entire combat.  There is no need for actions to be declared or determined prior to a characters turn.  A character's initiative is equal to Dexterity+Perception+1d100+Speed Edge. 
