@@ -53,7 +53,6 @@ All of these rules are only intended to be used in conjunction with the -signifi
 Skinstealing behaves as the drain rules above, but deals 2d10 ATT loss in place of drain and has no humanity cost.  A character reduced to 0 or lower ATT has their skin completely removed and dies.  There is no permanent ATT loss however, the ATT loss will not disappear with resurrection.  
 
 ### Combat Movement Codified
-
 |  | Close Combat Skill/Edge | Ranged Combat Skill/Edge | Any other Action
 | --- | --- | --- | --- |
 | Walking | No modifier | +10 modifier | No modifier
